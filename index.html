@@ -255,5 +255,120 @@ footer {
   2026 — 2027
 </footer>
 
+  
+<style>
+.mail-section {
+  padding: 35px 15px;
+  background: #fffafa;
+  color: #705a63;
+  text-align: center;
+}
+
+.mail-section h2 {
+  color: #d88f96;
+  font-size: 27px;
+}
+
+.sticker-board {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px auto;
+}
+
+.sticker-board img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.envelope {
+  max-width: 330px;
+  margin: 25px auto;
+}
+
+.envelope summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  padding: 45px 15px;
+  border: 2px solid #e8b6bd;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f9dfe3, #fff4f5);
+  box-shadow: 3px 5px 0 #e8cbd0;
+  color: #805e69;
+  font-size: 19px;
+}
+
+.envelope summary::-webkit-details-marker {
+  display: none;
+}
+
+.envelope summary::before {
+  content: "♡";
+  display: block;
+  font-size: 35px;
+  color: #d88f96;
+  margin-bottom: 8px;
+}
+
+.envelope .letter {
+  background: white;
+  border: 1px dashed #dbaeb8;
+  border-radius: 10px;
+  padding: 22px;
+  margin-top: 12px;
+  line-height: 2;
+}
+
+.envelope:nth-of-type(2) summary {
+  background: #e8f5fa;
+  border-color: #b8dce9;
+}
+
+.envelope:nth-of-type(3) summary {
+  background: #f8e9e9;
+}
+</style>
+
+<section class="mail-section">
+  <h2>little pieces of us</h2>
+  <p>little things, chosen with love</p>
+
+  <div class="sticker-board">
+    <img src="c9dd1925b2405da5252fb2d9adbcd33a.jpg">
+    <img src="bd987356c8699eac020636581b9b0093.jpg">
+    <img src="34646a55c821517e602d7f3aa858e6b7.jpg">
+    <img src="c55c4ac92b8b7b75cf61b06be7b31f8e8.jpg">
+    <img src="a009e0904a521f904730cae7403de03f.jpg">
+    <img src="fdede1b58626b686d0d74464e270b751.jpg">
+    <img src="6fca63e8d7bd963b5b911efc84baad07.jpg">
+    <img src="f3e12d47a2a3937cec74092a6cb1ddb0.jpg">
+  </div>
+
+  <details class="envelope">
+    <summary>open when you miss me</summary>
+    <div class="letter">
+      <p>حتى لو ما كنت جنبك، أتمنى تتذكرين إن فيه شخص يحب وجودك ويقدّره كثير.</p>
+    </div>
+  </details>
+
+  <details class="envelope">
+    <summary>a little reminder</summary>
+    <div class="letter">
+      <p>أنتِ شخص مميز عندي، ووجودك من الأشياء اللي أعتز فيها.</p>
+    </div>
+  </details>
+
+  <details class="envelope">
+    <summary>for your new chapter</summary>
+    <div class="letter">
+      <p>أتمنى لك أيام مليانة اكتشاف وتجارب جديدة وأشياء تحبينها.</p>
+    </div>
+  </details>
+</section>
+
 </body>
 </html>
